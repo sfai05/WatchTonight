@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:05:43.726468+00:00",
+  "generated_at": "2026-12-12T22:53:34.605930+00:00",
   "count": 30,
   "seasons": [
     {
@@ -11,7 +11,7 @@
       "air_date": "2026-11-01",
       "age_days": 41,
       "best_rank": 1,
-      "description": "Michael C. Hall faces a midlife crisis and rival killers in this acclaimed revival.",
+      "description": "Michael C. Hall and Uma Thurman drive this gripping New York crime thriller.",
       "overview": "Season 2 finds Dexter caught between two killers, one notorious and the other terrorizing New York in ways no one ever anticipated, all while battling his greatest enemy yet, a mid-life crisis. Harrison continues his own pursuit of justice as father and son face their darkest chapter.",
       "episode_count": 10,
       "total_episodes": 20,
@@ -171,8 +171,8 @@
       "season_id": 538684,
       "air_date": "2026-12-08",
       "age_days": 4,
-      "best_rank": 7,
-      "description": "Steve Martin, Martin Short, and Selena Gomez take their true-crime podcast across the pond.",
+      "best_rank": 10,
+      "description": "Steve Martin, Martin Short, and Selena Gomez take their witty mystery podcast to London.",
       "overview": "After successfully bringing the guilty to justice once again, Charles, Oliver and Mabel embark on their hardest case yet when the next victim - Cinda Canning - arrives at their doorstep, summoning them to London to catch her killer. Our beloved trio of true crime-solving podcasters must now navigate their way through the home of the cozy murder mystery, replete with a whole new collection of suspicious and particularly English-eccentric characters. But can they follow in the footsteps of the woman whose podcast started it all for them ... without having their story end the same as hers?",
       "episode_count": 10,
       "total_episodes": 60,
@@ -273,6 +273,101 @@
       "backdrop_path": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
     },
     {
+      "series_id": 256726,
+      "series_name": "Tantara",
+      "series_imdb_id": "tt35685457",
+      "season_number": 1,
+      "season_id": 398124,
+      "air_date": "2026-12-11",
+      "age_days": 1,
+      "best_rank": 3,
+      "description": "Song Hye-kyo and Gong Yoo lead Netflix's lavish drama about ambition in 1960s music.",
+      "overview": "드라마는 6·25 전쟁 직후 급성장한 쇼비지니스 세계를 다루면서 무대 위 스타와 그를 만드는 사람들의 이야기를 그린다.",
+      "episode_count": 22,
+      "total_episodes": 22,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "top_actors": [
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seol-hyun"
+      ],
+      "production_companies": [
+        "Studio Dragon",
+        "GTist",
+        "IMAGINUS"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=jotnnMcKTBU",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/noLfqUM3yvvE62Vnlsajm21p7Qw.jpg",
+      "tvdb_id": 451186,
+      "tvdb_season_id": 2132483,
+      "network": "Netflix",
+      "runtime": 51,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": null,
+        "imdb": {
+          "rating": 8.55,
+          "votes": null,
+          "season_rating": 8.55
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=AU"
+        }
+      },
+      "poster_path": "/noLfqUM3yvvE62Vnlsajm21p7Qw.jpg",
+      "backdrop_path": "/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg"
+    },
+    {
       "series_id": 64840,
       "series_name": "Signal",
       "series_imdb_id": "tt5332206",
@@ -280,8 +375,8 @@
       "season_id": 525714,
       "air_date": "2026-12-07",
       "age_days": 5,
-      "best_rank": 4,
-      "description": "Ten years after Season 1, the time-bending walkie-talkie crackles back to life with new mysteries.",
+      "best_rank": 2,
+      "description": "A mysterious radio reconnects detectives across time in this beloved Korean thriller's return.",
       "overview": "A mysterious radio signal reconnects the past and present, drawing detectives Park Hae-young and Cha Soo-hyun into new cases that could change the course of history.",
       "episode_count": 8,
       "total_episodes": 24,
@@ -393,129 +488,6 @@
       "backdrop_path": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg"
     },
     {
-      "series_id": 103540,
-      "series_name": "Percy Jackson and the Olympians",
-      "series_imdb_id": "tt12324366",
-      "season_number": 3,
-      "season_id": 532117,
-      "air_date": "2026-11-20",
-      "age_days": 22,
-      "best_rank": 5,
-      "description": "Yesterday's breathless finale raises the stakes as Percy races to rescue Annabeth from danger.",
-      "overview": "The stakes are higher than ever before as Percy is faced with the sudden disappearance of Annabeth and the impending Great Prophecy provided by the Oracle of Delphi, dictating the fate of Olympus. As foretold by the Oracle of Delphi, one demigod child of the \"Big Three\" is fated to raise Olympus to new heights or bring it crashing into ruin, with their own life hanging in the balance.",
-      "episode_count": 8,
-      "total_episodes": 24,
-      "genres": [
-        "Fantasy",
-        "Drama",
-        "Adventure"
-      ],
-      "top_actors": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri"
-      ],
-      "production_companies": [
-        "The Gotham Group",
-        "Co-Lab21",
-        "Mythomagic",
-        "Quaker Moving Pictures",
-        "20th Television"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=nD45l6hCyN8",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "tvdb_id": 415151,
-      "tvdb_season_id": 2261085,
-      "network": "Disney+",
-      "runtime": 41,
-      "status": "Continuing",
-      "ratings": {
-        "composite_score": 90.0,
-        "imdb": {
-          "rating": 7.0,
-          "votes": 54328,
-          "season_rating": null
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              },
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              },
-              {
-                "provider_id": 15,
-                "provider_name": "Hulu",
-                "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              },
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              },
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              },
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=AU"
-        }
-      },
-      "poster_path": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
-    },
-    {
       "series_id": 250670,
       "series_name": "Maxton Hall – The World Between Us",
       "series_imdb_id": "tt27792190",
@@ -523,8 +495,8 @@
       "season_id": 460161,
       "air_date": "2026-12-09",
       "age_days": 3,
-      "best_rank": 14,
-      "description": "Prime Video's global romance hit returns for its emotional final chapter with Ruby and James.",
+      "best_rank": 15,
+      "description": "Prime Video's global romance phenomenon returns with high-stakes drama and aching tension.",
       "overview": "Ruby's dream of going to Oxford is slipping away, but she refuses to give up. Together with James, they fight to prove her innocence. The closer they get to the truth, the more it threatens to tear everything apart. Friendships are tested and secrets they never expected come to light. In the end, they must decide – is love enough?",
       "episode_count": 6,
       "total_episodes": 18,
@@ -548,11 +520,11 @@
       "runtime": 47,
       "status": "Continuing",
       "ratings": {
-        "composite_score": 90.0,
+        "composite_score": 94.0,
         "imdb": {
-          "rating": 7.5,
+          "rating": 7.9,
           "votes": 26984,
-          "season_rating": null
+          "season_rating": 7.9
         }
       },
       "streaming_availability": {
@@ -609,100 +581,6 @@
       "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg"
     },
     {
-      "series_id": 270596,
-      "series_name": "The Murder of JonBenét Ramsey",
-      "series_imdb_id": "tt31614143",
-      "season_number": 1,
-      "season_id": 416906,
-      "air_date": "2026-12-10",
-      "age_days": 2,
-      "best_rank": 6,
-      "description": "Melissa McCarthy and Clive Owen anchor Netflix's gripping dramatization of the infamous 1996 cold case.",
-      "overview": "Follow the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramsey – exploring the unbreakable partnership of these two complex people – as husband and wife, as mother and father – who had committed themselves and their children to building the narrative of a perfect, privileged life only to have it destroyed one Christmas night in 1996.",
-      "episode_count": 6,
-      "total_episodes": 6,
-      "genres": [
-        "Mini-Series",
-        "Drama",
-        "Crime"
-      ],
-      "top_actors": [
-        "Melissa McCarthy",
-        "Clive Owen",
-        "Emily Mitchell"
-      ],
-      "production_companies": [
-        "101 Studios"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "tvdb_id": 454159,
-      "tvdb_season_id": 2145011,
-      "network": "Netflix",
-      "runtime": 55,
-      "status": "Ended",
-      "ratings": {
-        "composite_score": null,
-        "imdb": {
-          "rating": null,
-          "votes": null,
-          "season_rating": null
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 8,
-                "provider_name": "Netflix",
-                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=AU"
-        }
-      },
-      "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
-    },
-    {
       "series_id": 153312,
       "series_name": "Tulsa King",
       "series_imdb_id": "tt16358384",
@@ -710,8 +588,8 @@
       "season_id": 486637,
       "air_date": "2026-10-16",
       "age_days": 57,
-      "best_rank": 3,
-      "description": "Sylvester Stallone's crime boss faces mounting betrayal in a tense stretch toward next week's finale.",
+      "best_rank": 4,
+      "description": "Sylvester Stallone's mob boss battles ruthless new enemies in Paramount+'s hit crime drama.",
       "overview": "In season four, Dwight fights to legitimize his empire and protect his crew as corrupt politicians, dangerous new enemies, and a crushing personal loss hit from every direction. However, every hard-won gain comes with even harder truths: about loyalty, leadership and the cost of ambition. Each move drags Dwight deeper into the street instincts he left behind in New York - turning Tulsa into a battleground and Dwight into the one threat no one can afford to underestimate.",
       "episode_count": 10,
       "total_episodes": 39,
@@ -870,8 +748,8 @@
       "season_id": 555120,
       "air_date": "2026-12-04",
       "age_days": 8,
-      "best_rank": 24,
-      "description": "Jessica Raine and Peter Capaldi form an uneasy alliance to conclude this haunting thriller.",
+      "best_rank": 32,
+      "description": "Peter Capaldi and Jessica Raine deliver mind-bending suspense in this acclaimed Prime Video thriller.",
       "overview": "Lucy wakes every night at exactly 3:33am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
       "episode_count": 5,
       "total_episodes": 16,
@@ -956,6 +834,223 @@
       "backdrop_path": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg"
     },
     {
+      "series_id": 103540,
+      "series_name": "Percy Jackson and the Olympians",
+      "series_imdb_id": "tt12324366",
+      "season_number": 3,
+      "season_id": 532117,
+      "air_date": "2026-11-20",
+      "age_days": 22,
+      "best_rank": 6,
+      "description": "Darker stakes and fierce new quests power this thrilling third chapter on Disney+.",
+      "overview": "The stakes are higher than ever before as Percy is faced with the sudden disappearance of Annabeth and the impending Great Prophecy provided by the Oracle of Delphi, dictating the fate of Olympus. As foretold by the Oracle of Delphi, one demigod child of the \"Big Three\" is fated to raise Olympus to new heights or bring it crashing into ruin, with their own life hanging in the balance.",
+      "episode_count": 8,
+      "total_episodes": 24,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Adventure"
+      ],
+      "top_actors": [
+        "Walker Scobell",
+        "Leah Sava Jeffries",
+        "Aryan Simhadri"
+      ],
+      "production_companies": [
+        "The Gotham Group",
+        "Co-Lab21",
+        "Mythomagic",
+        "Quaker Moving Pictures",
+        "20th Television"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=nD45l6hCyN8",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "tvdb_id": 415151,
+      "tvdb_season_id": 2261085,
+      "network": "Disney+",
+      "runtime": 41,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": 85.0,
+        "imdb": {
+          "rating": 7.0,
+          "votes": 54328,
+          "season_rating": null
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 15,
+                "provider_name": "Hulu",
+                "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians/watch?locale=AU"
+        }
+      },
+      "poster_path": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
+    },
+    {
+      "series_id": 270596,
+      "series_name": "The Murder of JonBenét Ramsey",
+      "series_imdb_id": "tt31614143",
+      "season_number": 1,
+      "season_id": 416906,
+      "air_date": "2026-12-10",
+      "age_days": 2,
+      "best_rank": 8,
+      "description": "Melissa McCarthy and Clive Owen anchor Netflix's gripping dramatization of an infamous 1996 tragedy.",
+      "overview": "Follow the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramsey – exploring the unbreakable partnership of these two complex people – as husband and wife, as mother and father – who had committed themselves and their children to building the narrative of a perfect, privileged life only to have it destroyed one Christmas night in 1996.",
+      "episode_count": 6,
+      "total_episodes": 6,
+      "genres": [
+        "Mini-Series",
+        "Drama",
+        "Crime"
+      ],
+      "top_actors": [
+        "Melissa McCarthy",
+        "Clive Owen",
+        "Emily Mitchell"
+      ],
+      "production_companies": [
+        "101 Studios"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "tvdb_id": 454159,
+      "tvdb_season_id": 2145011,
+      "network": "Netflix",
+      "runtime": 55,
+      "status": "Ended",
+      "ratings": {
+        "composite_score": null,
+        "imdb": {
+          "rating": null,
+          "votes": null,
+          "season_rating": null
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=AU"
+        }
+      },
+      "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+    },
+    {
       "series_id": 85077,
       "series_name": "The Chosen",
       "series_imdb_id": "tt5622316",
@@ -963,8 +1058,8 @@
       "season_id": 508698,
       "air_date": "2026-11-15",
       "age_days": 27,
-      "best_rank": 28,
-      "description": "Fresh off its streaming finale, this acclaimed drama chronicles Jesus' final hours with emotional intensity.",
+      "best_rank": 36,
+      "description": "Devoted viewers are flocking to Season 6's intense, emotional chronicle of Jesus' final day.",
       "overview": "The hour has come. Season 6 captures Jesus' final day through the eyes of those who love Him-and those who condemn Him. In the face of loneliness and death, He stands resolute in His plan that has always led to one place: the cross.",
       "episode_count": 7,
       "total_episodes": 47,
@@ -1129,6 +1224,102 @@
       "backdrop_path": "/2YQFwn9aF7huTFHxn9lFTAn14F.jpg"
     },
     {
+      "series_id": 130853,
+      "series_name": "Bad Monkey",
+      "series_imdb_id": "tt15203646",
+      "season_number": 2,
+      "season_id": 537457,
+      "air_date": "2026-12-01",
+      "age_days": 11,
+      "best_rank": 33,
+      "description": "Vince Vaughn brings rapid-fire wit back to Apple TV's sunny Florida crime caper.",
+      "overview": "After Andrew Yancy witnesses the murder of Florida's finest fixer, an ambitious state attorney pairs him up with a strait-laced forensic accountant to solve the crime. Eager to regain his detective's badge, Yancy finds himself embroiled in a turf war between rival criminal organizations as he navigates a variety of Florida oddballs, including an erudite mob boss, his unhinged son and a hard-edged young woman who needs Yancy's protection. Meanwhile, Yancy contends with his aging father; unresolved romantic tension with Dr. Rosa Campensino, who launches her own investigation into a mysterious rash; and a bombastic animal relocation specialist whose business threatens the local environment.",
+      "episode_count": 10,
+      "total_episodes": 20,
+      "genres": [
+        "Drama",
+        "Crime",
+        "Comedy",
+        "Mystery"
+      ],
+      "top_actors": [
+        "Vince Vaughn",
+        "Natalie Martinez",
+        "John Ortiz"
+      ],
+      "production_companies": [
+        "Warner Bros. Television",
+        "Doozer"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=9ZiePpwIlAE",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
+      "tvdb_id": 408436,
+      "tvdb_season_id": 2188228,
+      "network": "Apple TV",
+      "runtime": 46,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": 84.0,
+        "imdb": {
+          "rating": 7.4,
+          "votes": 30720,
+          "season_rating": null
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=AU"
+        }
+      },
+      "poster_path": "/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
+      "backdrop_path": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg"
+    },
+    {
       "series_id": 72748,
       "series_name": "Strike",
       "series_imdb_id": "tt4276618",
@@ -1136,8 +1327,8 @@
       "season_id": 558930,
       "air_date": "2026-12-06",
       "age_days": 6,
-      "best_rank": 17,
-      "description": "Tom Burke and Holliday Grainger infiltrate a secretive religious cult in BBC's chilling new mystery.",
+      "best_rank": 22,
+      "description": "Tom Burke and Holliday Grainger investigate a sinister cult in BBC's latest detective chapter.",
       "overview": "When Robin goes undercover in a religious cult to rescue a young man, she and Strike uncover a decades-old death and a criminal enterprise hidden behind its humanitarian facade.",
       "episode_count": 5,
       "total_episodes": 24,
@@ -1163,7 +1354,7 @@
       "runtime": 58,
       "status": "Continuing",
       "ratings": {
-        "composite_score": 90.0,
+        "composite_score": 85.0,
         "imdb": {
           "rating": 7.5,
           "votes": 33908,
@@ -1287,102 +1478,6 @@
       "backdrop_path": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg"
     },
     {
-      "series_id": 130853,
-      "series_name": "Bad Monkey",
-      "series_imdb_id": "tt15203646",
-      "season_number": 2,
-      "season_id": 537457,
-      "air_date": "2026-12-01",
-      "age_days": 11,
-      "best_rank": 32,
-      "description": "Vince Vaughn and John Malkovich bring sun-soaked wit to Apple TV's acclaimed Florida noir.",
-      "overview": "After Andrew Yancy witnesses the murder of Florida's finest fixer, an ambitious state attorney pairs him up with a strait-laced forensic accountant to solve the crime. Eager to regain his detective's badge, Yancy finds himself embroiled in a turf war between rival criminal organizations as he navigates a variety of Florida oddballs, including an erudite mob boss, his unhinged son and a hard-edged young woman who needs Yancy's protection. Meanwhile, Yancy contends with his aging father; unresolved romantic tension with Dr. Rosa Campensino, who launches her own investigation into a mysterious rash; and a bombastic animal relocation specialist whose business threatens the local environment.",
-      "episode_count": 10,
-      "total_episodes": 20,
-      "genres": [
-        "Drama",
-        "Crime",
-        "Comedy",
-        "Mystery"
-      ],
-      "top_actors": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "John Ortiz"
-      ],
-      "production_companies": [
-        "Warner Bros. Television",
-        "Doozer"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=9ZiePpwIlAE",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
-      "tvdb_id": 408436,
-      "tvdb_season_id": 2188228,
-      "network": "Apple TV",
-      "runtime": 46,
-      "status": "Continuing",
-      "ratings": {
-        "composite_score": 84.0,
-        "imdb": {
-          "rating": 7.4,
-          "votes": 30720,
-          "season_rating": null
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=AU"
-        }
-      },
-      "poster_path": "/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
-      "backdrop_path": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg"
-    },
-    {
       "series_id": 117488,
       "series_name": "Yellowjackets",
       "series_imdb_id": "tt11041332",
@@ -1390,8 +1485,8 @@
       "season_id": 469273,
       "air_date": "2026-11-22",
       "age_days": 20,
-      "best_rank": 19,
-      "description": "The survival thriller's final season juggles post-rescue fallout and simmering adult rivalries.",
+      "best_rank": 23,
+      "description": "Melanie Lynskey and the survivors confront dark truths in this eerie survival thriller.",
       "overview": "Rescue draws closer to the teens’ wilderness location, but the survivors’ long-awaited salvation threatens to expose their darkest secrets. In the present-day timeline, an old flame has a homecoming of her own, returning to town with a hidden agenda. Happy returns? Not in the Yellowjackets’ world.",
       "episode_count": 10,
       "total_episodes": 39,
@@ -1421,7 +1516,7 @@
       "runtime": 57,
       "status": "Continuing",
       "ratings": {
-        "composite_score": 87.0,
+        "composite_score": 82.0,
         "imdb": {
           "rating": 7.7,
           "votes": 117471,
@@ -1550,258 +1645,6 @@
       "backdrop_path": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
     },
     {
-      "series_id": 319800,
-      "series_name": "NCIS: New York",
-      "series_imdb_id": "tt41814550",
-      "season_number": 1,
-      "season_id": 511093,
-      "air_date": "2026-10-06",
-      "age_days": 67,
-      "best_rank": null,
-      "description": "Already renewed for Season 2, LL Cool J and Scott Caan lead slick Manhattan cases.",
-      "overview": "NCIS Agent Sam Hanna returns to his hometown of New York City to their field office, partnering with a roguish agent and helping lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world.",
-      "episode_count": 14,
-      "total_episodes": 20,
-      "genres": [
-        "Drama",
-        "Crime",
-        "Action"
-      ],
-      "top_actors": [
-        "LL Cool J",
-        "Scott Caan",
-        "Jennifer Beals"
-      ],
-      "production_companies": [
-        "CBS Studios"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=VoAmd9Wpb-I",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-      "tvdb_id": 476836,
-      "tvdb_season_id": 2245411,
-      "network": "CBS",
-      "runtime": 42,
-      "status": "Continuing",
-      "ratings": {
-        "composite_score": null,
-        "imdb": {
-          "rating": 7.8,
-          "votes": 929,
-          "season_rating": 7.8
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "buy": [
-              {
-                "provider_id": 10,
-                "provider_name": "Amazon Video",
-                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-              },
-              {
-                "provider_id": 2,
-                "provider_name": "Apple TV Store",
-                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-              },
-              {
-                "provider_id": 7,
-                "provider_name": "Fandango At Home",
-                "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/319800-ncis-new-york/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/319800-ncis-new-york/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
-              }
-            ],
-            "buy": [
-              {
-                "provider_id": 2,
-                "provider_name": "Apple TV Store",
-                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/319800-ncis-new-york/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/319800-ncis-new-york/watch?locale=AU"
-        }
-      },
-      "poster_path": "/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-      "backdrop_path": "/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg"
-    },
-    {
-      "series_id": 211288,
-      "series_name": "Tracker",
-      "series_imdb_id": "tt13875494",
-      "season_number": 4,
-      "season_id": 532134,
-      "air_date": "2026-10-04",
-      "age_days": 69,
-      "best_rank": 17,
-      "description": "Justin Hartley keeps network audiences hooked as lone-wolf reward seeker Colter Shaw.",
-      "overview": "Lone-wolf survivalist Colter Shaw roams the country as a \"reward seeker,\" using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
-      "episode_count": 10,
-      "total_episodes": 65,
-      "genres": [
-        "Drama",
-        "Action"
-      ],
-      "top_actors": [
-        "Justin Hartley",
-        "Fiona Rene",
-        "Chris Lee"
-      ],
-      "production_companies": [
-        "ChangeUp Productions",
-        "AfterPortsmouth Productions",
-        "Beekeeper Entertainment",
-        "20th Television",
-        "Elwood Reid"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=yz4KP9Nza5g",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/piRdX66Y0KAxQuPAhAhj8JSlqPj.jpg",
-      "tvdb_id": 428433,
-      "tvdb_season_id": 2261210,
-      "network": "CBS",
-      "runtime": 42,
-      "status": "Continuing",
-      "ratings": {
-        "composite_score": 85.0,
-        "imdb": {
-          "rating": 8.0,
-          "votes": 31529,
-          "season_rating": 8.0
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              },
-              {
-                "provider_id": 15,
-                "provider_name": "Hulu",
-                "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
-              }
-            ],
-            "buy": [
-              {
-                "provider_id": 10,
-                "provider_name": "Amazon Video",
-                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-              },
-              {
-                "provider_id": 2,
-                "provider_name": "Apple TV Store",
-                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-              },
-              {
-                "provider_id": 3,
-                "provider_name": "Google Play Movies",
-                "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-              },
-              {
-                "provider_id": 7,
-                "provider_name": "Fandango At Home",
-                "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/211288-tracker/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/211288-tracker/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              },
-              {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
-              },
-              {
-                "provider_id": 230,
-                "provider_name": "Crave",
-                "logo_path": "/a2o4bE63LR71m8jHrkx9BnBucN0.png"
-              }
-            ],
-            "buy": [
-              {
-                "provider_id": 2,
-                "provider_name": "Apple TV Store",
-                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/211288-tracker/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/211288-tracker/watch?locale=AU"
-        }
-      },
-      "poster_path": "/piRdX66Y0KAxQuPAhAhj8JSlqPj.jpg",
-      "backdrop_path": "/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg"
-    },
-    {
       "series_id": 258862,
       "series_name": "Sacred Jewel",
       "series_imdb_id": "tt41939482",
@@ -1809,8 +1652,8 @@
       "season_id": 401632,
       "air_date": "2026-12-05",
       "age_days": 7,
-      "best_rank": 10,
-      "description": "Brand-new episodes drop today in Ahn Bo-hyun's sweeping historical epic of war and loyalty.",
+      "best_rank": 7,
+      "description": "Ahn Bo-hyun and Claudia Kim lead a lush historical quest set amid Mongol invasions.",
       "overview": "Set during the final years of the Mongol invasions of Korea, the story follows a group risking everything to recover and protect the sacred Avalokitesvara Jewel on a perilous mission across the Goryeo Dynasty. As war rages, Commander Baek-gyeol, Princess Wang-hee, and their companions must navigate love, sacrifice, and political turmoil in a fight for their nation's future.",
       "episode_count": 14,
       "total_episodes": 14,
@@ -1835,7 +1678,7 @@
       "tvdb_id": 452174,
       "tvdb_season_id": 2136799,
       "network": "JTBC",
-      "runtime": 72,
+      "runtime": 70,
       "status": "Continuing",
       "ratings": {
         "composite_score": null,
@@ -1906,8 +1749,8 @@
       "season_id": 514230,
       "air_date": "2026-09-30",
       "age_days": 73,
-      "best_rank": 30,
-      "description": "Zach Braff and Donald Faison wrap up a nostalgic, big-hearted Christmas finale at Sacred Heart.",
+      "best_rank": 18,
+      "description": "Zach Braff and Donald Faison keep Sacred Heart's trademark heart and humor alive.",
       "overview": "JD and Turk scrub in together for the first time in a long time: Medicine has changed; interns have changed; but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
       "episode_count": 10,
       "total_episodes": 19,
@@ -1932,7 +1775,7 @@
       "runtime": 21,
       "status": "Continuing",
       "ratings": {
-        "composite_score": 77.5,
+        "composite_score": 82.5,
         "imdb": {
           "rating": 7.75,
           "votes": 12805,
@@ -2027,101 +1870,6 @@
       "backdrop_path": "/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg"
     },
     {
-      "series_id": 213375,
-      "series_name": "VisionQuest",
-      "series_imdb_id": "tt23112594",
-      "season_number": 1,
-      "season_id": 314452,
-      "air_date": "2026-10-13",
-      "age_days": 60,
-      "best_rank": null,
-      "description": "Paul Bettany and James Spader headline Marvel's surprisingly weird, soulful sci-fi follow-up to WandaVision.",
-      "overview": "The Vision, rebooted and having escaped from those who sought to weaponize him, has been in hiding. Searching for new meaning, he consults the AI personas embedded in his programming, including Friday, Edith, Jarvis, and the infamous Ultron. His discreet existence ends when a bounty placed on his head thrusts him on the run with Thomas Shepherd, a mysterious boy who may be Vision's son reincarnate. As Vision evades capture, he must confront his nature, resist Ultron's influence, and unravel the enigma that is his young companion if he's to survive.",
-      "episode_count": 8,
-      "total_episodes": 8,
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Adventure"
-      ],
-      "top_actors": [
-        "Paul Bettany",
-        "James Spader",
-        "Ruaridh Mollica"
-      ],
-      "production_companies": [
-        "Marvel Studios",
-        "Kevin Feige Productions"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=1UE2Oh_IwHs",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
-      "tvdb_id": 426606,
-      "tvdb_season_id": 2027603,
-      "network": "Disney+",
-      "runtime": 54,
-      "status": "Ended",
-      "ratings": {
-        "composite_score": 84.5,
-        "imdb": {
-          "rating": 8.25,
-          "votes": 14696,
-          "season_rating": 8.25
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 337,
-                "provider_name": "Disney Plus",
-                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=AU"
-        }
-      },
-      "poster_path": "/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
-      "backdrop_path": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg"
-    },
-    {
       "series_id": 247718,
       "series_name": "MobLand",
       "series_imdb_id": "tt31510819",
@@ -2129,8 +1877,8 @@
       "season_id": 528409,
       "air_date": "2026-09-18",
       "age_days": 85,
-      "best_rank": 40,
-      "description": "Tom Hardy and Pierce Brosnan anchor a ruthless London crime saga that demands a binge.",
+      "best_rank": 26,
+      "description": "Tom Hardy and Pierce Brosnan bring fierce swagger to Paramount+'s London gangland saga.",
       "overview": "In the second season, the Harrigans struggle to show a unified front as rising rivals threaten their fractured criminal empire – and Harry Da Souza, their street-smart and formidable 'fixer', must walk a dangerous tightrope when tensions within the family intensify. As violence spills into every corner of their lives, loyalties snap, safety proves temporary, and the battle for power leaves no room for mercy.",
       "episode_count": 10,
       "total_episodes": 21,
@@ -2288,8 +2036,8 @@
       "season_id": 532831,
       "air_date": "2026-10-29",
       "age_days": 44,
-      "best_rank": 34,
-      "description": "Rose McIver and Utkarsh Ambudkar keep the spirited comedy flying with fresh weekly laughs.",
+      "best_rank": 27,
+      "description": "Warm, breezy comfort comedy with fresh weekly episodes from CBS's spirited B&B ensemble.",
       "overview": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear. Ghosts spins the funny​, heartfelt story about a ​newfound dream that reveals connection and self-discovery aren't just for the living.",
       "episode_count": 8,
       "total_episodes": 101,
@@ -2428,6 +2176,652 @@
       "backdrop_path": "/p5FOkor90VRBJEEhUMFdFdkixfe.jpg"
     },
     {
+      "series_id": 213375,
+      "series_name": "VisionQuest",
+      "series_imdb_id": "tt23112594",
+      "season_number": 1,
+      "season_id": 314452,
+      "air_date": "2026-10-13",
+      "age_days": 60,
+      "best_rank": 19,
+      "description": "Paul Bettany and James Spader explore identity and AI in Marvel's sleek sci-fi series.",
+      "overview": "The Vision, rebooted and having escaped from those who sought to weaponize him, has been in hiding. Searching for new meaning, he consults the AI personas embedded in his programming, including Friday, Edith, Jarvis, and the infamous Ultron. His discreet existence ends when a bounty placed on his head thrusts him on the run with Thomas Shepherd, a mysterious boy who may be Vision's son reincarnate. As Vision evades capture, he must confront his nature, resist Ultron's influence, and unravel the enigma that is his young companion if he's to survive.",
+      "episode_count": 8,
+      "total_episodes": 8,
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Adventure"
+      ],
+      "top_actors": [
+        "Paul Bettany",
+        "James Spader",
+        "Ruaridh Mollica"
+      ],
+      "production_companies": [
+        "Marvel Studios",
+        "Kevin Feige Productions"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=1UE2Oh_IwHs",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
+      "tvdb_id": 426606,
+      "tvdb_season_id": 2027603,
+      "network": "Disney+",
+      "runtime": 54,
+      "status": "Ended",
+      "ratings": {
+        "composite_score": 89.5,
+        "imdb": {
+          "rating": 8.25,
+          "votes": 14696,
+          "season_rating": 8.25
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=AU"
+        }
+      },
+      "poster_path": "/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
+      "backdrop_path": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg"
+    },
+    {
+      "series_id": 84773,
+      "series_name": "The Lord of the Rings: The Rings of Power",
+      "series_imdb_id": "tt7631058",
+      "season_number": 3,
+      "season_id": 467821,
+      "air_date": "2026-11-11",
+      "age_days": 31,
+      "best_rank": 14,
+      "description": "Sauron's quest for the One Ring fuels Prime Video's biggest Middle-earth spectacle yet.",
+      "overview": "Jumping forward several years from the events of Season Two, Season Three takes place at the height of the War of the Elves and Sauron, as the Dark Lord seeks to craft the One Ring that will give him the edge he needs to win the war, bind all peoples to his will - and at last rule all Middle-earth.",
+      "episode_count": 8,
+      "total_episodes": 24,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Adventure",
+        "Action",
+        "Mystery"
+      ],
+      "top_actors": [
+        "Charlie Vickers",
+        "Morfydd Clark",
+        "Robert Aramayo"
+      ],
+      "production_companies": [
+        "Amazon Studios",
+        "New Line Cinema",
+        "Amazon MGM Studios"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=maP_Kyy3DCA",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "tvdb_id": 367506,
+      "tvdb_season_id": 2171719,
+      "network": "Prime Video",
+      "runtime": 67,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": 78.2,
+        "imdb": {
+          "rating": 7.12,
+          "votes": 451631,
+          "season_rating": 7.12
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 9,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 9,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 119,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 119,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=AU"
+        }
+      },
+      "poster_path": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
+    },
+    {
+      "series_id": 292741,
+      "series_name": "Nocturne",
+      "series_imdb_id": "tt26598805",
+      "season_number": 1,
+      "season_id": 458731,
+      "air_date": "2026-10-29",
+      "age_days": 44,
+      "best_rank": 20,
+      "description": "Stephen Graham, Liev Schreiber, and Zazie Beetz anchor Apple TV's chilling serial-killer manhunt.",
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "episode_count": 10,
+      "total_episodes": 10,
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "top_actors": [
+        "Stephen Graham",
+        "Liev Schreiber",
+        "Zazie Beetz"
+      ],
+      "production_companies": [
+        "A+E Studios",
+        "Range Studios",
+        "Degraw Street Productions",
+        "Fountain Films",
+        "Strong & Dobbs"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=AaEy1f2Dgys",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "tvdb_id": 430654,
+      "tvdb_season_id": 2045444,
+      "network": "Apple TV",
+      "runtime": 47,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": null,
+        "imdb": {
+          "rating": null,
+          "votes": null,
+          "season_rating": null
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 350,
+                "provider_name": "Apple TV",
+                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=AU"
+        }
+      },
+      "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop_path": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
+    },
+    {
+      "series_id": 456,
+      "series_name": "The Simpsons",
+      "series_imdb_id": "tt0096697",
+      "season_number": 38,
+      "season_id": 529943,
+      "air_date": "2026-09-27",
+      "age_days": 76,
+      "best_rank": 5,
+      "description": "Springfield's iconic animated family keeps rolling with fresh Sunday episodes on FOX and Hulu.",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "episode_count": 15,
+      "total_episodes": 816,
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "top_actors": [
+        "Dan Castellaneta",
+        "Julie Kavner",
+        "Nancy Cartwright"
+      ],
+      "production_companies": [
+        "Gracie Films",
+        "20th Century Fox Television",
+        "20th Television Animation",
+        "20th Television"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/tnPBA5xCCR3EWgap15STjiD4MvO.jpg",
+      "tvdb_id": 71663,
+      "tvdb_season_id": 2263964,
+      "network": "FOX",
+      "runtime": 24,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": 100.0,
+        "imdb": {
+          "rating": 8.6,
+          "votes": 473790,
+          "season_rating": null
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 15,
+                "provider_name": "Hulu",
+                "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              },
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 3,
+                "provider_name": "Google Play Movies",
+                "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+              },
+              {
+                "provider_id": 7,
+                "provider_name": "Fandango At Home",
+                "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/456-the-simpsons/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 29,
+                "provider_name": "Sky Go",
+                "logo_path": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/456-the-simpsons/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 230,
+                "provider_name": "Crave",
+                "logo_path": "/a2o4bE63LR71m8jHrkx9BnBucN0.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/456-the-simpsons/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 436,
+                "provider_name": "Fetch TV",
+                "logo_path": "/hFTUerTxMwrM9RIo9z48qxCsi7z.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/456-the-simpsons/watch?locale=AU"
+        }
+      },
+      "poster_path": "/tnPBA5xCCR3EWgap15STjiD4MvO.jpg",
+      "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
+    },
+    {
+      "series_id": 4614,
+      "series_name": "NCIS",
+      "series_imdb_id": "tt0364845",
+      "season_number": 24,
+      "season_id": 532133,
+      "air_date": "2026-10-06",
+      "age_days": 67,
+      "best_rank": 4,
+      "description": "Reliable network comfort viewing with fresh weekly cases and familiar faces on CBS.",
+      "overview": "NCIS (Naval Criminal Investigative Service) is more than just an action drama. With liberal doses of humor, it’s a show that focuses on the sometimes complex and always amusing dynamics of a team forced to work together in high-stress situations. From murder and espionage to terrorism and stolen submarines, these special agents investigate all crimes with Navy or Marine Corps ties.",
+      "episode_count": 10,
+      "total_episodes": 527,
+      "genres": [
+        "Drama",
+        "Crime",
+        "Adventure",
+        "Action",
+        "Thriller",
+        "Mystery"
+      ],
+      "top_actors": [
+        "Sean Murray",
+        "Michael Weatherly",
+        "Wilmer Valderrama"
+      ],
+      "production_companies": [
+        "Paramount Television",
+        "Belisarius Productions",
+        "CBS Studios"
+      ],
+      "trailer_url": "https://www.youtube.com/watch?v=_jVtYQKWJRM",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/oy8CuB0chcBmnAuzJZA5pB1yEc1.jpg",
+      "tvdb_id": 72108,
+      "tvdb_season_id": 2253193,
+      "network": "CBS",
+      "runtime": 45,
+      "status": "Continuing",
+      "ratings": {
+        "composite_score": 96.8,
+        "imdb": {
+          "rating": 8.18,
+          "votes": 178368,
+          "season_rating": 8.18
+        }
+      },
+      "streaming_availability": {
+        "US": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              },
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 3,
+                "provider_name": "Google Play Movies",
+                "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+              },
+              {
+                "provider_id": 7,
+                "provider_name": "Fandango At Home",
+                "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/4614-ncis/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 531,
+                "provider_name": "Paramount Plus",
+                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              },
+              {
+                "provider_id": 130,
+                "provider_name": "Sky Store",
+                "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/4614-ncis/watch?locale=GB"
+        },
+        "CA": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 531,
+                "provider_name": "Paramount Plus",
+                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/4614-ncis/watch?locale=CA"
+        },
+        "AU": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 385,
+                "provider_name": "BINGE",
+                "logo_path": "/1Hzele1xJnA7xfQyWKNQnTnWAio.png"
+              },
+              {
+                "provider_id": 531,
+                "provider_name": "Paramount Plus",
+                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+              },
+              {
+                "provider_id": 134,
+                "provider_name": "Foxtel Now",
+                "logo_path": "/qRZkZY5kgqXaLr4QFp7ON0wG5rB.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/4614-ncis/watch?locale=AU"
+        }
+      },
+      "poster_path": "/oy8CuB0chcBmnAuzJZA5pB1yEc1.jpg",
+      "backdrop_path": "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
+    },
+    {
       "series_id": 95350,
       "series_name": "Lanterns",
       "series_imdb_id": "tt26545992",
@@ -2436,7 +2830,7 @@
       "air_date": "2026-08-16",
       "age_days": 118,
       "best_rank": null,
-      "description": "Kyle Chandler and Aaron Pierre ground DC's cosmic cops in a gritty HBO detective mystery.",
+      "description": "Kyle Chandler and Aaron Pierre bring grounded detective grit to HBO's cosmic mystery.",
       "overview": "Follows intergalactic cops John Stewart and Hal Jordan as they uncover a dark mystery.",
       "episode_count": 8,
       "total_episodes": 8,
@@ -2590,7 +2984,7 @@
       "air_date": "2026-10-01",
       "age_days": 72,
       "best_rank": null,
-      "description": "Florence Pugh delivers a magnetic lead performance in Zoe Kazan's lush Steinbeck adaptation.",
+      "description": "Lush Steinbeck adaptation anchored by a magnetic lead performance from Florence Pugh.",
       "overview": "In the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel.",
       "episode_count": 7,
       "total_episodes": 7,
@@ -2678,56 +3072,80 @@
       "backdrop_path": "/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg"
     },
     {
-      "series_id": 80748,
-      "series_name": "FBI",
-      "series_imdb_id": "tt7491982",
-      "season_number": 9,
-      "season_id": 532128,
-      "air_date": "2026-10-05",
-      "age_days": 68,
-      "best_rank": null,
-      "description": "High-stakes New York investigations keep CBS's veteran action procedural humming every week.",
-      "overview": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-      "episode_count": 11,
-      "total_episodes": 167,
+      "series_id": 2734,
+      "series_name": "Law & Order: Special Victims Unit",
+      "series_imdb_id": "tt0203259",
+      "season_number": 28,
+      "season_id": 524282,
+      "air_date": "2026-10-08",
+      "age_days": 65,
+      "best_rank": 1,
+      "description": "Mariska Hargitay still commands prime time in NBC's unstoppable crime procedural juggernaut.",
+      "overview": "Delves into the dark side of the NYC underworld as the detectives investigate and prosecute various sexually oriented crimes, including rape, pedophilia, domestic violence, and the abuses of children, the disabled, and elderly victims of non-sexual crimes who require specialist handling, all while trying to balance the effects of the investigation on their own lives as they try not to let the dark side of these crimes affect them.",
+      "episode_count": 12,
+      "total_episodes": 605,
       "genres": [
         "Drama",
         "Crime",
-        "Action"
+        "Thriller",
+        "Mystery"
       ],
       "top_actors": [
-        "Missy Peregrym",
-        "Zeeko Zaki",
-        "John Boyd"
+        "Mariska Hargitay",
+        "Ice-T",
+        "Kelli Giddish"
       ],
       "production_companies": [
         "Wolf Entertainment",
         "Universal Television",
-        "CBS Studios"
+        "Studios USA",
+        "Universal Media Studios"
       ],
-      "trailer_url": "https://www.youtube.com/watch?v=O7oPFgb6VNE",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/5CPPq2VcSlDC5y6rn8fahMtLjzW.jpg",
-      "tvdb_id": 350071,
-      "tvdb_season_id": 2252315,
-      "network": "CBS",
-      "runtime": 42,
+      "trailer_url": "https://www.youtube.com/watch?v=O53wYUc_fA4",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/9jSAze0V2amiU65HXHvhFJ6h26Q.jpg",
+      "tvdb_id": 75692,
+      "tvdb_season_id": 2256682,
+      "network": "NBC",
+      "runtime": 44,
       "status": "Continuing",
       "ratings": {
-        "composite_score": 81.3,
+        "composite_score": 95.0,
         "imdb": {
-          "rating": 8.13,
-          "votes": 29523,
-          "season_rating": 8.13
+          "rating": 8.0,
+          "votes": 147907,
+          "season_rating": 8.0
         }
       },
       "streaming_availability": {
         "US": {
           "services": {
+            "subscription": [
+              {
+                "provider_id": 15,
+                "provider_name": "Hulu",
+                "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+              },
+              {
+                "provider_id": 386,
+                "provider_name": "Peacock Premium",
+                "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+              },
+              {
+                "provider_id": 387,
+                "provider_name": "Peacock Premium Plus",
+                "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+              }
+            ],
             "buy": [
               {
                 "provider_id": 10,
                 "provider_name": "Amazon Video",
                 "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              },
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
               },
               {
                 "provider_id": 3,
@@ -2741,25 +3159,25 @@
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/80748-fbi/watch?locale=US"
+          "link": "https://www.themoviedb.org/tv/2734-law-order-special-victims-unit/watch?locale=US"
         },
         "UK": {
           "services": {
             "subscription": [
               {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
               },
               {
                 "provider_id": 29,
                 "provider_name": "Sky Go",
                 "logo_path": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
-              },
-              {
-                "provider_id": 39,
-                "provider_name": "Now TV",
-                "logo_path": "/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
               }
             ],
             "buy": [
@@ -2772,40 +3190,67 @@
                 "provider_id": 10,
                 "provider_name": "Amazon Video",
                 "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-              },
-              {
-                "provider_id": 130,
-                "provider_name": "Sky Store",
-                "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png"
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/80748-fbi/watch?locale=GB"
+          "link": "https://www.themoviedb.org/tv/2734-law-order-special-victims-unit/watch?locale=GB"
         },
         "CA": {
           "services": {
             "subscription": [
               {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+                "provider_id": 119,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              }
+            ],
+            "buy": [
+              {
+                "provider_id": 2,
+                "provider_name": "Apple TV Store",
+                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              },
+              {
+                "provider_id": 10,
+                "provider_name": "Amazon Video",
+                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/80748-fbi/watch?locale=CA"
+          "link": "https://www.themoviedb.org/tv/2734-law-order-special-victims-unit/watch?locale=CA"
         },
         "AU": {
           "services": {
             "subscription": [
               {
+                "provider_id": 8,
+                "provider_name": "Netflix",
+                "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+              },
+              {
+                "provider_id": 119,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              },
+              {
+                "provider_id": 337,
+                "provider_name": "Disney Plus",
+                "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+              },
+              {
                 "provider_id": 385,
                 "provider_name": "BINGE",
                 "logo_path": "/1Hzele1xJnA7xfQyWKNQnTnWAio.png"
-              },
-              {
-                "provider_id": 531,
-                "provider_name": "Paramount Plus",
-                "logo_path": "/pkx3klJlwW5JdtaulvDx6hDNtch.png"
               },
               {
                 "provider_id": 134,
@@ -2828,112 +3273,19 @@
                 "provider_id": 10,
                 "provider_name": "Amazon Video",
                 "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+              },
+              {
+                "provider_id": 436,
+                "provider_name": "Fetch TV",
+                "logo_path": "/hFTUerTxMwrM9RIo9z48qxCsi7z.png"
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/80748-fbi/watch?locale=AU"
+          "link": "https://www.themoviedb.org/tv/2734-law-order-special-victims-unit/watch?locale=AU"
         }
       },
-      "poster_path": "/5CPPq2VcSlDC5y6rn8fahMtLjzW.jpg",
-      "backdrop_path": "/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg"
-    },
-    {
-      "series_id": 84773,
-      "series_name": "The Lord of the Rings: The Rings of Power",
-      "series_imdb_id": "tt7631058",
-      "season_number": 3,
-      "season_id": 467821,
-      "air_date": "2026-11-11",
-      "age_days": 31,
-      "best_rank": 16,
-      "description": "Middle-earth erupts into full-scale conflict as Sauron moves closer to forging the One Ring.",
-      "overview": "Jumping forward several years from the events of Season Two, Season Three takes place at the height of the War of the Elves and Sauron, as the Dark Lord seeks to craft the One Ring that will give him the edge he needs to win the war, bind all peoples to his will - and at last rule all Middle-earth.",
-      "episode_count": 8,
-      "total_episodes": 24,
-      "genres": [
-        "Fantasy",
-        "Drama",
-        "Adventure",
-        "Action",
-        "Mystery"
-      ],
-      "top_actors": [
-        "Charlie Vickers",
-        "Morfydd Clark",
-        "Robert Aramayo"
-      ],
-      "production_companies": [
-        "Amazon Studios",
-        "New Line Cinema",
-        "Amazon MGM Studios"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=maP_Kyy3DCA",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "tvdb_id": 367506,
-      "tvdb_season_id": 2171719,
-      "network": "Prime Video",
-      "runtime": 67,
-      "status": "Continuing",
-      "ratings": {
-        "composite_score": 78.2,
-        "imdb": {
-          "rating": 7.12,
-          "votes": 451631,
-          "season_rating": 7.12
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 9,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 9,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 119,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 119,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=AU"
-        }
-      },
-      "poster_path": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
+      "poster_path": "/9jSAze0V2amiU65HXHvhFJ6h26Q.jpg",
+      "backdrop_path": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
     },
     {
       "series_id": 288673,
@@ -2944,7 +3296,7 @@
       "air_date": "2026-10-07",
       "age_days": 66,
       "best_rank": null,
-      "description": "Mike Flanagan reimagines Stephen King's horror classic through the lens of modern teenage cruelty.",
+      "description": "Summer H. Howell and Samantha Sloyan anchor this haunting, modern Stephen King adaptation.",
       "overview": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
       "episode_count": 8,
       "total_episodes": 8,
@@ -3038,8 +3390,8 @@
       "season_id": 456459,
       "air_date": "2026-11-11",
       "age_days": 31,
-      "best_rank": 9,
-      "description": "Prophetic visions spark townwide hysteria in Netflix's buzzy, Y2K-set Catholic schoolgirl psychodrama.",
+      "best_rank": 17,
+      "description": "This provocative Catholic-schoolgirl drama blends dark secrets, teen angst, and eerie hysteria.",
       "overview": "After a dance-team initiation goes awry, a group of badly behaved Catholic school girls begin having prophetic visions that set off mass hysteria in their town.",
       "episode_count": 8,
       "total_episodes": 8,
@@ -3123,104 +3475,7 @@
         }
       },
       "poster_path": "/dlpA3iKKT0AfhQf91kgsJbD04AC.jpg",
-      "backdrop_path": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg"
-    },
-    {
-      "series_id": 292741,
-      "series_name": "Nocturne",
-      "series_imdb_id": "tt26598805",
-      "season_number": 1,
-      "season_id": 458731,
-      "air_date": "2026-10-29",
-      "age_days": 44,
-      "best_rank": 12,
-      "description": "Stephen Graham chills as an imprisoned killer matching wits with Liev Schreiber and Zazie Beetz.",
-      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "episode_count": 10,
-      "total_episodes": 10,
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "top_actors": [
-        "Stephen Graham",
-        "Liev Schreiber",
-        "Zazie Beetz"
-      ],
-      "production_companies": [
-        "A+E Studios",
-        "Range Studios",
-        "Degraw Street Productions",
-        "Fountain Films",
-        "Strong & Dobbs"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=AaEy1f2Dgys",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "tvdb_id": 430654,
-      "tvdb_season_id": 2045444,
-      "network": "Apple TV",
-      "runtime": 47,
-      "status": "Continuing",
-      "ratings": {
-        "composite_score": null,
-        "imdb": {
-          "rating": null,
-          "votes": null,
-          "season_rating": null
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 350,
-                "provider_name": "Apple TV",
-                "logo_path": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/292741-nocturne/watch?locale=AU"
-        }
-      },
-      "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "backdrop_path": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
+      "backdrop_path": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg"
     },
     {
       "series_id": 273207,
@@ -3231,7 +3486,7 @@
       "air_date": "2026-09-16",
       "age_days": 87,
       "best_rank": null,
-      "description": "Maria Sten steps out of Reacher's shadow in a punchy Chicago private-eye spinoff.",
+      "description": "Maria Sten steps into the spotlight for a crisp, punchy Chicago crime spinoff.",
       "overview": "Frances Neagley is a private investigator in Chicago. When she learns that a beloved friend from her past has been killed in a suspicious accident, she becomes hell bent on justice. Using everything she's learned from Jack Reacher and her time as a member of the 110 Special Investigators, Neagley puts herself on a dangerous path to uncover a menacing evil.",
       "episode_count": 8,
       "total_episodes": 8,
@@ -3318,45 +3573,48 @@
       "backdrop_path": "/uYOYLFQ4q7asuhdiKXCqGaeAQUH.jpg"
     },
     {
-      "series_id": 321958,
-      "series_name": "Line of Fire",
-      "series_imdb_id": "tt39365612",
+      "series_id": 171802,
+      "series_name": "Blade Runner 2099",
+      "series_imdb_id": "tt18224594",
       "season_number": 1,
-      "season_id": 515438,
-      "air_date": "2026-09-21",
-      "age_days": 82,
-      "best_rank": null,
-      "description": "Peter Krause and Hope Davis lead an unruly family of federal agents clashing over jurisdiction.",
-      "overview": "A family of law enforcement agents bridges personal differences and crosses professional boundaries as they tackle cases for the FBI, US Marshals, Secret Service and Department of Justice. After a seemingly cut-and-dry case turns into a deadly conspiracy, they must use the expertise from a lifetime of protecting civilians and politicians to protect one another and bring the killer to justice … even if it means betraying their sworn code.",
-      "episode_count": 10,
-      "total_episodes": 13,
+      "season_id": 259438,
+      "air_date": "2026-11-24",
+      "age_days": 18,
+      "best_rank": 13,
+      "description": "Michelle Yeoh and Hunter Schafer star in Prime Video's visually striking cyberpunk noir.",
+      "overview": "Cora, a fugitive turned Blade Runner, partners with Olwen, a dying Replicant, to hunt a runaway in a reborn Los Angeles. Together they uncover a truth threatening to destroy their fragile city.",
+      "episode_count": 8,
+      "total_episodes": 8,
       "genres": [
-        "Drama",
-        "Crime"
+        "Science Fiction",
+        "Mini-Series"
       ],
       "top_actors": [
-        "Peter Krause",
-        "Hope Davis",
-        "Kat Cunning"
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Dimitri Abold"
       ],
       "production_companies": [
-        "Universal Television",
-        "Random Acts",
-        "Thousand Voices"
+        "Scott Free Productions",
+        "Amazon MGM Studios",
+        "Alcon Television Group",
+        "Noetic",
+        "J.A. Green Construction Corp.",
+        "Cynthia Yorkin Productions"
       ],
-      "trailer_url": "https://www.youtube.com/watch?v=gp4bgJ3N0fw",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/pN17UHdhurLsQPI275fkuzSluUf.jpg",
-      "tvdb_id": 477711,
-      "tvdb_season_id": 2249083,
-      "network": "NBC",
-      "runtime": 42,
-      "status": "Continuing",
+      "trailer_url": "https://www.youtube.com/watch?v=1d4x_eSdqNc",
+      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "tvdb_id": 424855,
+      "tvdb_season_id": 2020047,
+      "network": "Prime Video",
+      "runtime": 57,
+      "status": "Ended",
       "ratings": {
-        "composite_score": 77.8,
+        "composite_score": null,
         "imdb": {
-          "rating": 7.78,
-          "votes": 2012,
-          "season_rating": 7.78
+          "rating": null,
+          "votes": null,
+          "season_rating": null
         }
       },
       "streaming_availability": {
@@ -3364,58 +3622,53 @@
           "services": {
             "subscription": [
               {
-                "provider_id": 386,
-                "provider_name": "Peacock Premium",
-                "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
-              }
-            ],
-            "buy": [
-              {
-                "provider_id": 10,
-                "provider_name": "Amazon Video",
-                "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-              },
-              {
-                "provider_id": 2,
-                "provider_name": "Apple TV Store",
-                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-              },
-              {
-                "provider_id": 7,
-                "provider_name": "Fandango At Home",
-                "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+                "provider_id": 9,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/321958-line-of-fire/watch?locale=US"
+          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=US"
+        },
+        "UK": {
+          "services": {
+            "subscription": [
+              {
+                "provider_id": 9,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+              }
+            ]
+          },
+          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=GB"
         },
         "CA": {
           "services": {
-            "buy": [
+            "subscription": [
               {
-                "provider_id": 2,
-                "provider_name": "Apple TV Store",
-                "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+                "provider_id": 119,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/321958-line-of-fire/watch?locale=CA"
+          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=CA"
         },
         "AU": {
           "services": {
             "subscription": [
               {
-                "provider_id": 1899,
-                "provider_name": "HBO Max",
-                "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+                "provider_id": 119,
+                "provider_name": "Amazon Prime Video",
+                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
               }
             ]
           },
-          "link": "https://www.themoviedb.org/tv/321958-line-of-fire/watch?locale=AU"
+          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=AU"
         }
       },
-      "poster_path": "/pN17UHdhurLsQPI275fkuzSluUf.jpg",
-      "backdrop_path": "/wywNNHCRHJ129yTGTYBujnP4vRq.jpg"
+      "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
     },
     {
       "series_id": 254630,
@@ -3425,8 +3678,8 @@
       "season_id": 394085,
       "air_date": "2026-11-12",
       "age_days": 30,
-      "best_rank": 8,
-      "description": "Anthony Mackie hunts Jamie Dornan across three timelines in Apple TV's twisty Zurich heist thriller.",
+      "best_rank": 5,
+      "description": "Anthony Mackie and Jamie Dornan square off in Apple TV's slick Zurich heist thriller.",
       "overview": "A disgraced FBI agent and an American career criminal play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
       "episode_count": 8,
       "total_episodes": 8,
@@ -3515,104 +3768,6 @@
       },
       "poster_path": "/5CSL2ZWR9scRbrN8NqAy5C0MncY.jpg",
       "backdrop_path": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
-    },
-    {
-      "series_id": 171802,
-      "series_name": "Blade Runner 2099",
-      "series_imdb_id": "tt18224594",
-      "season_number": 1,
-      "season_id": 259438,
-      "air_date": "2026-11-24",
-      "age_days": 18,
-      "best_rank": 15,
-      "description": "Michelle Yeoh and Hunter Schafer wander a visually breathtaking neo-noir future Los Angeles.",
-      "overview": "Cora, a fugitive turned Blade Runner, partners with Olwen, a dying Replicant, to hunt a runaway in a reborn Los Angeles. Together they uncover a truth threatening to destroy their fragile city.",
-      "episode_count": 8,
-      "total_episodes": 8,
-      "genres": [
-        "Science Fiction",
-        "Mini-Series"
-      ],
-      "top_actors": [
-        "Michelle Yeoh",
-        "Hunter Schafer",
-        "Dimitri Abold"
-      ],
-      "production_companies": [
-        "Scott Free Productions",
-        "Amazon MGM Studios",
-        "Alcon Television Group",
-        "Noetic",
-        "J.A. Green Construction Corp.",
-        "Cynthia Yorkin Productions"
-      ],
-      "trailer_url": "https://www.youtube.com/watch?v=1d4x_eSdqNc",
-      "poster_url": "https://www.themoviedb.org/t/p/w300_and_h450_bestv2/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "tvdb_id": 424855,
-      "tvdb_season_id": 2020047,
-      "network": "Prime Video",
-      "runtime": 57,
-      "status": "Ended",
-      "ratings": {
-        "composite_score": null,
-        "imdb": {
-          "rating": null,
-          "votes": null,
-          "season_rating": null
-        }
-      },
-      "streaming_availability": {
-        "US": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 9,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=US"
-        },
-        "UK": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 9,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=GB"
-        },
-        "CA": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 119,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=CA"
-        },
-        "AU": {
-          "services": {
-            "subscription": [
-              {
-                "provider_id": 119,
-                "provider_name": "Amazon Prime Video",
-                "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-              }
-            ]
-          },
-          "link": "https://www.themoviedb.org/tv/171802-blade-runner-2099/watch?locale=AU"
-        }
-      },
-      "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
     }
   ]
 }
